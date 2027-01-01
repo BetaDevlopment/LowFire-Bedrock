@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases"><img src="https://img.shields.io/badge/Download-Releases-2ea44f?style=for-the-badge&logo=github" alt="Download"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20release-2ea44f?style=for-the-badge&logo=github" alt="Download"></a>
 </p>
 
 ---
@@ -32,7 +32,7 @@
 
 ## 📥 Install
 
-Download `LowFire_Bedrock_1.0.4.mcpack` from the **[releases](../../releases)**.
+Download the `.mcpack` file from the **[latest release](../../releases/latest)**.
 
 **On your own device:** open the file, then turn the pack on under *Settings → Global Resources*. Put it at the top of the list.
 
